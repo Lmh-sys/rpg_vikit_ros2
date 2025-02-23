@@ -1,25 +1,19 @@
-cmake_minimum_required(VERSION 2.8.3)
+cmake_minimum_required(VERSION 3.5)
 project(vikit_py)
 
-## Find catkin macros and libraries
-## if COMPONENTS list like find_package(catkin REQUIRED COMPONENTS xyz)
-## is used, also find other catkin packages
-find_package(catkin REQUIRED COMPONENTS
-  rospy
-)
+find_package(ament_cmake REQUIRED)
 
-## Uncomment this if the package has a setup.py. This macro ensures
-## modules and global scripts declared therein get installed
-## See http://ros.org/doc/api/catkin/html/user_guide/setup_dot_py.html
-catkin_python_setup()
+# Find Python dependencies
+find_package(rclpy REQUIRED)
 
-catkin_package(
-#  INCLUDE_DIRS include
-#  LIBRARIES vikit_py
-#  CATKIN_DEPENDS rospy
-#  DEPENDS system_lib
-)
+# Uncomment this if the package has a setup.py. This macro ensures
+# modules and global scripts declared therein get installed
+ament_python_install_package(${PROJECT_NAME})
 
+# Include directories
 include_directories(
-  ${catkin_INCLUDE_DIRS}
+  ${rclpy_INCLUDE_DIRS}
 )
+
+# Declare ament package
+ament_package()

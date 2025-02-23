@@ -58,7 +58,7 @@ ForwardCompositionalSE3( vector<PinholeCamera>& cam_pyr,
 #if 0
   if(log_)
   {
-    permon_.init("forward", ros::package::getPath("rpl_examples") + "/trace/img_align/data",
+    permon_.init("forward", ament_index_cpp::get_package_share_directory("rpl_examples") + "/trace/img_align/data",
                  test_id, true);
     permon_.addLog("iter");
     permon_.addLog("level");
@@ -102,7 +102,7 @@ ForwardCompositionalSE3( vector<PinholeCamera>& cam_pyr,
 #if 0
   if(log_)
   {
-    permon_.init("forward", ros::package::getPath("rpl_examples") + "/trace/img_align/data",
+    permon_.init("forward", ament_index_cpp::get_package_share_directory("rpl_examples") + "/trace/img_align/data",
                  test_id, true);
     permon_.addLog("iter");
     permon_.addLog("level");
@@ -279,7 +279,7 @@ SecondOrderMinimisationSE3( vector<PinholeCamera>& cam_pyr,
   if(log_)
   {
     // Init Performance Monitor
-    permon_.init("esm", ros::package::getPath("rpl_examples") + "/trace/img_align/data",
+    permon_.init("esm", ament_index_cpp::get_package_share_directory("rpl_examples") + "/trace/img_align/data",
                  test_id, true);
     permon_.addLog("iter");
     permon_.addLog("level");
