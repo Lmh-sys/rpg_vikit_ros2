@@ -35,7 +35,7 @@ publishPointMarker(rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr
                    int action,
                    double marker_scale,
                    const Vector3d& color,
-                   rclcpp::Duration lifetime = rclcpp::Duration(0));
+                   rclcpp::Duration lifetime = rclcpp::Duration::from_seconds(0));
 
 void
 publishLineMarker(rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub,
@@ -47,7 +47,7 @@ publishLineMarker(rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr 
                   int action,
                   double marker_scale,
                   const Vector3d& color,
-                  rclcpp::Duration lifetime = rclcpp::Duration(0));
+                  rclcpp::Duration lifetime = rclcpp::Duration::from_seconds(0));
 
 void
 publishArrowMarker(rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr pub,
@@ -89,7 +89,7 @@ publishFrameMarker(rclcpp::Publisher<visualization_msgs::msg::Marker>::SharedPtr
                    int id,
                    int action,
                    double marker_scale,
-                   rclcpp::Duration lifetime = rclcpp::Duration(0));
+                   rclcpp::Duration lifetime = rclcpp::Duration::from_seconds(0));
 
 } // namespace output_helper
 } // namespace vk
